@@ -1,0 +1,136 @@
+/* Ski Line — habillage neige, encre, rouge DVA. Montserrat + Onest.
+   Palette propre (§ 10) : 2 couleurs + 1 accent. Titres d'une seule couleur. */
+.skin-sl h1,.skin-sl h2,.skin-sl h3{font-family:var(--serif);font-weight:900;letter-spacing:-.03em;line-height:1.04;color:var(--ink)}
+.skin-sl h1{font-size:clamp(2.4rem,4.8vw,3.8rem);max-width:16ch}
+.skin-sl h2{font-size:clamp(1.8rem,3.6vw,2.9rem);font-weight:800}
+.skin-sl h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.skin-sl h1 em,.skin-sl h2 em{font-style:normal;color:var(--ink)}
+.skin-sl .eyebrow{font:700 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+.skin-sl .btn{border-radius:8px;font-weight:700;letter-spacing:.01em}
+.skin-sl .brand{font-family:var(--serif);font-weight:800;letter-spacing:-.02em}
+
+/* marque : « SKI LINE » + icône montagne */
+.skin-sl .brand .mk{width:26px;height:26px;flex:none;color:var(--accent)}
+.skin-sl .brand b{display:block;font-size:1.05rem;line-height:1;letter-spacing:.04em}
+.skin-sl .brand span{display:block;font:600 10px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+
+/* HERO plein cadre photographique (§ 10) : neige/montagne sous voile sombre, titre blanc, rien par-dessus */
+.skin-sl .hero{position:relative;min-height:clamp(600px,85svh,860px);display:flex;align-items:flex-end;overflow:hidden}
+.skin-sl .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,31,46,.08) 0%,rgba(26,31,46,.28) 40%,rgba(26,31,46,.72) 75%,rgba(26,31,46,.88) 100%);z-index:1}
+.skin-sl .hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.skin-sl .hero .wrap{position:relative;z-index:2;padding-bottom:clamp(60px,9vw,110px)}
+.skin-sl .hero h1,.skin-sl .hero h2{color:#fff}
+.skin-sl .hero h1{font-size:clamp(2.8rem,5.6vw,4.4rem);max-width:14ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.skin-sl .hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:6px}
+.skin-sl .hero .eyebrow{color:rgba(255,255,255,.88);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.skin-sl .hero .lead{color:rgba(255,255,255,.9);font-size:clamp(1.05rem,1.7vw,1.22rem);max-width:48ch;line-height:1.55}
+.skin-sl .hero .btn-row{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Sections générales */
+.skin-sl .section{padding:clamp(48px,7vw,88px) 0}
+.skin-sl .section-head{margin-bottom:clamp(28px,4vw,48px)}
+.skin-sl .section-head h2{margin:8px 0 12px}
+.skin-sl .lead{font-size:clamp(1rem,1.5vw,1.15rem);color:var(--muted);max-width:56ch;line-height:1.6}
+
+/* Catalogue : cartes éditoriales avec photo de Gudauri en background (style Black Crows) */
+.skin-sl .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.skin-sl .cat-card{background:var(--ink);border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/5;display:flex;align-items:flex-end;transition:transform .25s,box-shadow .25s}
+.skin-sl .cat-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px -8px rgba(0,0,0,.4)}
+.skin-sl .cat-card .cat-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .35s}
+.skin-sl .cat-card:hover .cat-bg{transform:scale(1.05)}
+.skin-sl .cat-card::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,31,46,.1) 0%,rgba(26,31,46,.4) 50%,rgba(26,31,46,.92) 100%);z-index:1}
+.skin-sl .cat-card .cat-body{position:relative;z-index:2;padding:28px 24px;color:#fff;width:100%}
+.skin-sl .cat-card h3{font:900 1.5rem/1.2 var(--serif);color:#fff;margin:0 0 10px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.skin-sl .cat-card .cat-desc{font:400 14px/1.5 var(--sans);color:rgba(255,255,255,.88);margin:0 0 18px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.skin-sl .cat-card .cat-foot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.skin-sl .cat-card .cat-price{font:800 1rem/1 var(--serif);color:rgba(255,255,255,.9)}
+.skin-sl .cat-card .cat-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;background:var(--accent);color:#fff;border-radius:7px;font:600 13px/1 var(--sans);text-decoration:none;transition:background .2s}
+.skin-sl .cat-card .cat-btn:hover{background:#b52d24}
+.skin-sl .cat-card .cat-btn svg{width:14px;height:14px}
+@media (max-width:640px){
+  .skin-sl .cat-grid{grid-template-columns:1fr}
+  .skin-sl .cat-card{aspect-ratio:3/4}
+}
+
+/* Bande avalanche : fond sombre, leur différenciateur */
+.skin-sl .avl{background:var(--ink);color:#fff}
+.skin-sl .avl h2{color:#fff}
+.skin-sl .avl .lead{color:rgba(255,255,255,.78)}
+.skin-sl .avl .eyebrow{color:var(--accent)}
+.skin-sl .avl-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:24px;transition:background .2s}
+.skin-sl .avl-card:hover{background:rgba(255,255,255,.10)}
+.skin-sl .avl-card svg{width:28px;height:28px;color:var(--accent);margin-bottom:14px}
+.skin-sl .avl-card h3{color:#fff;margin:0 0 8px;font-size:1.2rem}
+.skin-sl .avl-card p{color:rgba(255,255,255,.76);font-size:14.5px;margin:0 0 16px;line-height:1.5}
+.skin-sl .avl-card .p{font:600 14px/1.3 var(--sans);color:rgba(255,255,255,.7)}
+@media (min-width:761px){.preview-bar{position:static;border-radius:0;text-align:center;max-width:none;background:#06120f;padding:12px 14px}}
+.skin-sl .hero a.btn-tel,.skin-sl .cta a.btn-tel,.skin-sl .mobile-nav a.btn-tel{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.skin-sl .site-header:not(.solid) a.lang{color:#fff}
+.skin-sl .crumbs{color:rgba(6,18,15,.62)}
+.skin-sl .crumbs a{color:var(--ink)}
+.skin-sl .site-header:not(.solid){background:linear-gradient(180deg,rgba(6,18,15,.6),rgba(6,18,15,0))}
+.skin-sl .site-header:not(.solid) .brand span{color:rgba(255,255,255,.82)}
+.skin-sl .avl-card .p small{display:block;font:500 12px/1.3 var(--sans);color:rgba(255,255,255,.55);margin-top:5px}
+.skin-sl .avl .link-arrow{color:var(--accent)}
+.skin-sl .avl .link-arrow svg{color:var(--accent)}
+.skin-sl .avl .split-media img{border-radius:var(--radius);width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* CTA final : photo plein cadre sous voile sombre */
+.skin-sl .cta{position:relative;border-radius:var(--radius);overflow:hidden;padding:clamp(48px,8vw,96px) clamp(24px,5vw,56px);color:#fff;text-align:center}
+.skin-sl .cta::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,31,46,.5),rgba(26,31,46,.85));z-index:1}
+.skin-sl .cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.skin-sl .cta h2,.skin-sl .cta p,.skin-sl .cta .acts{position:relative;z-index:2}
+.skin-sl .cta h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.7rem)}
+.skin-sl .cta p{color:rgba(255,255,255,.85);max-width:44ch;margin:12px auto 24px}
+.skin-sl .cta .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.skin-sl .cta .btn-primary:hover{background:#b52d24;border-color:#b52d24}
+
+/* Galerie : 3 photos avec hover */
+.skin-sl .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skin-sl .gal img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-sm);transition:transform .35s}
+.skin-sl .gal figure{margin:0;position:relative;overflow:hidden;border-radius:var(--radius-sm)}
+.skin-sl .gal figure:hover img{transform:scale(1.05)}
+.skin-sl .gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(26,31,46,.85);color:#fff;font:600 12px var(--sans);padding:5px 9px;border-radius:5px;backdrop-filter:blur(4px)}
+@media (max-width:860px){.skin-sl .gal{grid-template-columns:repeat(2,1fr)}}
+
+/* Contact, FAQ, trust */
+.skin-sl .facts{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-direction:column;gap:12px}
+.skin-sl .facts li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--ink)}
+.skin-sl .facts svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+.skin-sl .facts b{display:block;font:700 1rem/1.3 var(--serif)}
+.skin-sl .checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.skin-sl .checks li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--ink)}
+.skin-sl .checks svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+.skin-sl .checks b{display:block;font:800 1rem/1.25 var(--serif)}
+.skin-sl .faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.skin-sl .faq summary{font:700 1rem/1.4 var(--sans);color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.skin-sl .faq summary::-webkit-details-marker{display:none}
+.skin-sl .faq summary::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:700;transition:transform .2s}
+.skin-sl .faq details[open] summary::after{transform:rotate(45deg)}
+.skin-sl .faq .ans{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.6}
+
+/* Barre collante : WhatsApp */
+.skin-sl .sticky-book{background:var(--ink);padding:10px 14px 10px 16px}
+.skin-sl .btn-primary{background:var(--accent);border:1.5px solid var(--accent);color:#fff}
+.skin-sl .btn-primary:hover{background:#b52d24;border-color:#b52d24}
+.skin-sl .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff}
+.skin-sl .btn-ghost:hover{background:rgba(255,255,255,.1)}
+.skin-sl .sticky-book .btn-primary{min-height:44px}
+.skin-sl .acts{display:flex;flex-wrap:wrap;gap:10px}
+.skin-sl .acts .btn{min-height:50px}
+.skin-sl .btn-tel{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.skin-sl .on-dark .btn-tel{border-color:rgba(255,255,255,.35);color:#fff}
+.skin-sl .acts svg{width:18px;height:18px}
+html,body{overflow-x:hidden;max-width:100%}
+.skin-sl .sl-credits{font-size:12px;color:rgba(255,255,255,.55);max-width:60ch}
+
+/* Responsive 390 */
+@media (max-width:900px){
+  .skin-sl .hero{min-height:85svh}
+  .skin-sl .hero .wrap{padding-bottom:clamp(100px,16vw,140px)}
+  .skin-sl .brand .mk{width:30px;height:30px}
+  .skin-sl .brand b{font-size:1.1rem}
+  .skin-sl .acts{flex-direction:column}
+  .skin-sl .acts .btn{width:100%;justify-content:center}
+  body{padding-bottom:84px}
+}
